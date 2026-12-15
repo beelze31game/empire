@@ -1,0 +1,268 @@
+[
+  {
+    "name": "Samurai Invasion",
+    "image": "samuraiinvasion",
+    "color": "#e46a65",
+    "start": "2026-11-27",
+    "end": "2026-11-28"
+  },
+  {
+    "name": "Samurai Invasion",
+    "image": "samuraiinvasion",
+    "color": "#e46a65",
+    "start": "2026-12-04",
+    "end": "2026-12-05"
+  },
+  {
+    "name": "Samurai Invasion",
+    "image": "samuraiinvasion",
+    "color": "#e46a65",
+    "start": "2026-12-11",
+    "end": "2026-12-12"
+  },
+  {
+    "name": "Samurai Invasion",
+    "image": "samuraiinvasion",
+    "color": "#e46a65",
+    "start": "2026-12-18",
+    "end": "2026-12-19"
+  },
+  {
+    "name": "Samurai Invasion",
+    "image": "samuraiinvasion",
+    "color": "#e46a65",
+    "start": "2026-12-25",
+    "end": "2026-12-26"
+  },
+  {
+    "name": "Nomad Invasion",
+    "image": "nomadinvasion",
+    "color": "#e4b45f",
+    "start": "2026-11-21",
+    "end": "2026-11-24"
+  },
+  {
+    "name": "Nomad Invasion",
+    "image": "nomadinvasion",
+    "color": "#e4b45f",
+    "start": "2026-11-28",
+    "end": "2026-12-01"
+  },
+  {
+    "name": "Nomad Invasion",
+    "image": "nomadinvasion",
+    "color": "#e4b45f",
+    "start": "2026-12-05",
+    "end": "2026-12-08"
+  },
+  {
+    "name": "Nomad Invasion",
+    "image": "nomadinvasion",
+    "color": "#e4b45f",
+    "start": "2026-12-12",
+    "end": "2026-12-15"
+  },
+  {
+    "name": "Nomad Invasion",
+    "image": "nomadinvasion",
+    "color": "#e4b45f",
+    "start": "2026-12-19",
+    "end": "2026-12-22"
+  },
+  {
+    "name": "Nomad Invasion",
+    "image": "nomadinvasion",
+    "color": "#e4b45f",
+    "start": "2026-12-26",
+    "end": "2026-12-29"
+  },
+  {
+    "name": "Bloodcrow Invasion",
+    "image": "bloodcrow",
+    "color": "#d275a0",
+    "start": "2026-11-24",
+    "end": "2026-11-27"
+  },
+  {
+    "name": "Bloodcrow Invasion",
+    "image": "bloodcrow",
+    "color": "#d275a0",
+    "start": "2026-12-08",
+    "end": "2026-12-11"
+  },
+  {
+    "name": "Bloodcrow Invasion",
+    "image": "bloodcrow",
+    "color": "#d275a0",
+    "start": "2026-12-22",
+    "end": "2026-12-25"
+  },
+  {
+    "name": "War of the Realms",
+    "image": "waroftherealms",
+    "color": "#779be9",
+    "start": "2026-12-01",
+    "end": "2026-12-04"
+  },
+  {
+    "name": "War of the Realms",
+    "image": "waroftherealms",
+    "color": "#779be9",
+    "start": "2026-12-15",
+    "end": "2026-12-18"
+  },
+  {
+    "name": "War of the Realms",
+    "image": "waroftherealms",
+    "color": "#779be9",
+    "start": "2026-12-29",
+    "end": "2027-01-01"
+  },
+  {
+    "name": "Berimond · Kingdom",
+    "image": "berimond",
+    "color": "#d3c283",
+    "start": "2026-11-24",
+    "end": "2026-11-27"
+  },
+  {
+    "name": "Berimond · Kingdom",
+    "image": "berimond",
+    "color": "#d3c283",
+    "start": "2026-12-22",
+    "end": "2026-12-25"
+  },
+  {
+    "name": "Berimond · Invasion",
+    "image": "berimond",
+    "color": "#d3c283",
+    "start": "2026-12-12",
+    "end": "2026-12-15"
+  },
+  {
+    "name": "Bladecoast",
+    "image": "bladecoast",
+    "color": "#62c4c7",
+    "start": "2026-12-12",
+    "end": "2026-12-19"
+  },
+  {
+    "name": "Rift Raid",
+    "image": "riftraid",
+    "color": "#a58ae8",
+    "start": "2026-12-07",
+    "end": "2026-12-14"
+  },
+  {
+    "name": "Grand Tournament",
+    "image": "grandtournament",
+    "color": "#e3c16d",
+    "start": "2026-11-23",
+    "end": "2026-11-30"
+  },
+  {
+    "name": "Beyond the Horizon",
+    "image": "beyondthehorizon",
+    "color": "#73a3e6",
+    "start": "2026-11-19",
+    "end": "2026-11-23"
+  },
+  {
+    "name": "Beyond the Horizon",
+    "image": "beyondthehorizon",
+    "color": "#73a3e6",
+    "start": "2026-12-03",
+    "end": "2026-12-07"
+  },
+  {
+    "name": "Beyond the Horizon",
+    "image": "beyondthehorizon",
+    "color": "#73a3e6",
+    "start": "2026-12-14",
+    "end": "2026-12-21"
+  },
+  {
+    "name": "Beyond the Horizon",
+    "image": "beyondthehorizon",
+    "color": "#73a3e6",
+    "start": "2026-12-31",
+    "end": "2027-01-04"
+  },
+  {
+    "name": "Outer Realms",
+    "image": "outerrealms",
+    "color": "#80ba8b",
+    "start": "2026-11-23",
+    "end": "2026-11-26"
+  },
+  {
+    "name": "Outer Realms",
+    "image": "outerrealms",
+    "color": "#80ba8b",
+    "start": "2026-11-30",
+    "end": "2026-12-03"
+  },
+  {
+    "name": "Outer Realms",
+    "image": "outerrealms",
+    "color": "#80ba8b",
+    "start": "2026-12-07",
+    "end": "2026-12-10"
+  },
+  {
+    "name": "Outer Realms",
+    "image": "outerrealms",
+    "color": "#80ba8b",
+    "start": "2026-12-10",
+    "end": "2026-12-14"
+  },
+  {
+    "name": "Outer Realms",
+    "image": "outerrealms",
+    "color": "#80ba8b",
+    "start": "2026-12-21",
+    "end": "2026-12-24"
+  },
+  {
+    "name": "Outer Realms",
+    "image": "outerrealms",
+    "color": "#80ba8b",
+    "start": "2026-12-24",
+    "end": "2026-12-28"
+  },
+  {
+    "name": "Outer Realms",
+    "image": "outerrealms",
+    "color": "#80ba8b",
+    "start": "2026-12-28",
+    "end": "2026-12-31"
+  },
+  {
+    "name": "Imperial Patronage",
+    "image": "patronage",
+    "color": "#dba878",
+    "start": "2026-11-17",
+    "end": "2026-11-24"
+  },
+  {
+    "name": "Imperial Patronage",
+    "image": "patronage",
+    "color": "#dba878",
+    "start": "2026-12-18",
+    "end": "2026-12-25"
+  },
+  {
+    "name": "Grand Nobility Contest · Dragon Rider",
+    "image": "ltpe",
+    "color": "#c989e0",
+    "start": "2026-11-17",
+    "end": "2026-12-18"
+  },
+  {
+    "name": "Grand Nobility Contest · Christmas",
+    "image": "ltpe",
+    "color": "#c989e0",
+    "start": "2026-12-18",
+    "end": "2027-01-16"
+  }
+]
